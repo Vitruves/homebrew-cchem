@@ -2,7 +2,7 @@ class Cchem < Formula
   desc "High-performance cheminformatics engine in plain C11"
   homepage "https://vitruves.github.io/cchem/"
   url "https://github.com/Vitruves/cchem/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "b2506703adc00a1d275da0fbbae673aa2b9462082721a45eed871cf9c1254dc3"
+  sha256 "d69f6686e16e4bf8930cf5a42f3bc11b00168456ef64ab6b6c643974349ba984"
   license "Apache-2.0"
   head "https://github.com/Vitruves/cchem.git", branch: "main"
 
@@ -17,7 +17,7 @@ class Cchem < Formula
 
   resource "carquet" do
     url "https://github.com/Vitruves/carquet/archive/de33c85c320ccff1b9a90d4fb2af33a4f6d87513.tar.gz"
-    sha256 "03c04b6d66d5e7bf0fda15be384bc8ae5ef231e09b69f6e591423debdde1bc06"
+    sha256 "d69f6686e16e4bf8930cf5a42f3bc11b00168456ef64ab6b6c643974349ba984"
   end
 
   def install
